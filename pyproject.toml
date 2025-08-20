@@ -23,8 +23,8 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/yourusername/create-smithery-python-unofficial"
-Issues = "https://github.com/yourusername/create-smithery-python-unofficial/issues"
+Homepage = "https://github.com/glassBead-tc/create-smithery-python"
+Issues = "https://github.com/glassBead-tc/create-smithery-python/issues"
 
 [project.scripts]
 create-smithery-python = "create_smithery_python.cli:app"

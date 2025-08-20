@@ -1,5 +1,8 @@
 # create-smithery-python (Unofficial)
 
+[![PyPI version](https://badge.fury.io/py/create-smithery-python-unofficial.svg)](https://pypi.org/project/create-smithery-python-unofficial/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
 > ⚠️ **Note**: This is an unofficial community implementation. For official Smithery tools, please visit [smithery.ai](https://smithery.ai).
 
 Create MCP servers for Smithery using Python and FastMCP.
